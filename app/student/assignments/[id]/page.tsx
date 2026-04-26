@@ -142,11 +142,11 @@ export default function AssignmentDetails() {
                 
                 <div className="space-y-1.5">
                   <label className="text-xs font-bold uppercase tracking-widest text-text-secondary">
-                    Comments (Optional)
+                    Comments (Please mention the file size here)
                   </label>
                   <textarea 
                     className="input-field min-h-[100px] resize-none"
-                    placeholder="Add a note to your trainer..."
+                    placeholder="Add a note to your trainer (e.g., File size is 2MB)..."
                   ></textarea>
                 </div>
 

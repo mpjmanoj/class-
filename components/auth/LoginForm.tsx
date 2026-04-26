@@ -8,7 +8,7 @@ import { Eye, EyeOff, Loader2 } from 'lucide-react';
 
 export const LoginForm = () => {
   const [role, setRole] = useState<UserRole>('student');
-  const [email, setEmail] = useState('student@skillforge.com');
+  const [email, setEmail] = useState('password123');
   const [password, setPassword] = useState('password123');
   const [showPassword, setShowPassword] = useState(false);
   const [error, setError] = useState('');
@@ -44,7 +44,7 @@ export const LoginForm = () => {
       </div>
 
       <div className="flex p-1 bg-background rounded-lg">
-        {(['student', 'trainer', 'admin'] as UserRole[]).map((r) => (
+        {(['student', 'trainer'] as UserRole[]).map((r) => (
           <button
             key={r}
             type="button"
@@ -63,14 +63,14 @@ export const LoginForm = () => {
       <form onSubmit={handleSubmit} className="space-y-4">
         <div className="space-y-1.5">
           <label className="text-xs font-semibold uppercase tracking-wider text-text-secondary ml-1">
-            Email Address
+            Login ID
           </label>
           <input
-            type="email"
+            type="text"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             className="input-field"
-            placeholder="name@example.com"
+            placeholder="password123"
             required
           />
         </div>

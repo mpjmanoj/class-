@@ -35,7 +35,7 @@ export default function StudentDashboard() {
       </div>
 
       <div className="grid lg:grid-cols-3 gap-8">
-        <div className="lg:col-span-2 space-y-4">
+        <div className="lg:col-span-3 space-y-4">
           <div className="flex items-center justify-between">
             <h2 className="text-xl font-bold text-text-primary">Recent Assignments</h2>
             <Link href="/student/assignments" className="text-sm font-semibold text-primary hover:underline flex items-center gap-1">
@@ -78,35 +78,7 @@ export default function StudentDashboard() {
           </div>
         </div>
 
-        <div className="space-y-4">
-          <h2 className="text-xl font-bold text-text-primary">Quick Stats</h2>
-          <div className="card p-6 space-y-6">
-            <div className="space-y-2">
-              <div className="flex justify-between text-sm">
-                <span className="text-text-secondary font-medium">Course Completion</span>
-                <span className="text-text-primary font-bold">75%</span>
-              </div>
-              <div className="h-2 bg-background rounded-full overflow-hidden">
-                <div className="h-full bg-primary w-3/4"></div>
-              </div>
-            </div>
 
-            <div className="space-y-4">
-              <p className="text-xs font-bold text-text-secondary uppercase tracking-widest">Deadlines This Week</p>
-              <div className="space-y-3">
-                <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-lg bg-danger/10 text-danger flex items-center justify-center font-bold text-xs uppercase">
-                    Mar<br/>25
-                  </div>
-                  <div>
-                    <p className="text-sm font-bold text-text-primary">DBMS Queries</p>
-                    <p className="text-xs text-text-secondary">2 days remaining</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
       </div>
     </div>
   );
